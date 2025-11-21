@@ -1,0 +1,44 @@
+{
+  "shoes": [
+    {
+      "id": 1,
+      "manufacturer": "Nike",
+      "price": 2500,
+      "size": 42,
+      "color": "black",
+      "img": "http://localhost:3000/images/nike.jpg"
+    },
+    {
+      "id": 2,
+      "manufacturer": "Adidas",
+      "price": 1800,
+      "size": 41,
+      "color": "white",
+      "img": "http://localhost:3000/images/adidas.jpg"
+    },
+    {
+      "id": 3,
+      "manufacturer": "Puma",
+      "price": 2000,
+      "size": 43,
+      "color": "blue",
+      "img": "http://localhost:3000/images/puma.jpg"
+    },
+    {
+      "id": 4,
+      "manufacturer": "Reebok",
+      "price": 2200,
+      "size": 40,
+      "color": "red",
+      "img": "http://localhost:3000/images/reebok.jpg"
+    },
+    {
+      "id": 5,
+      "manufacturer": "New Balance",
+      "price": 4000,
+      "size": 44,
+      "color": "grey",
+      "img": "http://localhost:3000/images/nike.jpg"
+    }
+  ]
+}

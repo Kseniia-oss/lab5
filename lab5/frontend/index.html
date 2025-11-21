@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lab5</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <nav>
+        <button class="tab">My Shop</button>
+        <button class="tab">My Shoes</button>
+        <button class="tab" id="createShoeBtn">Create Shoe</button>
+      </nav>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Type something..." />
+        <button id="searchBtn">Search</button>
+        <button id="clearBtn">Clear</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <h3>Manage shoes</h3>
+        <label>
+          <input type="checkbox" id="sortToggle" /> Sort by the most expensive
+        </label>
+        <div class="counter">
+          <p>Count total price:</p>
+          <button id="countBtn">Count</button>
+          <p id="totalPrice">Total: 0 грн</p>
+        </div>
+      </aside>
+
+      <main id="shoesContainer" class="cards"></main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
